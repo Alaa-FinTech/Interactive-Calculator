@@ -1,0 +1,25 @@
+print("WELCOM TO SIMPLE CALCULATOR 2\n")
+num1=float(input("Enter your first number :"))
+oper=input("Choose your operation (+,-,*,/,%) : ")
+num2=float(input("Enter your second number :"))
+if oper=="+":
+    result=num1+num2
+    print(num1, "+", num2, "=" ,result )
+elif oper=="-":
+    result=num1-num2
+    print(num1, "-", num2, "=" ,result )
+elif oper=="*":
+    result=num1*num2
+    print(num1, "*", num2, "=" ,result )
+elif oper=="%":
+    result=num1%num2
+    print(num1, "%", num2, "=" ,result )
+elif oper=="/":
+    if num2!="0":
+        result=num1/num2
+        print(num1, "/", num2, "=" ,result )
+    else:
+        print("CANT DIVISION BY ZERO")
+    
+else:
+    print("SORRY,WRONG operation")
